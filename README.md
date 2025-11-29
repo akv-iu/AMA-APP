@@ -1,3 +1,6 @@
+AMA-App is a clean and simple communication app built with secure OTP login, smooth onboarding, and reliable email support through Resend. Users can create unique usernames, send real-time messages, and move through a modern interface with an easy dashboard, navbar, and message cards. Everything is backed by modular APIs and fast MongoDB queries, keeping the experience quick and responsive.
+
+
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
